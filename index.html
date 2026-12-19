@@ -1,86 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>My GitHub Page</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lukman Ariff Ibrahim — IT Technical Support &amp; Operations</title>
+  <meta name="description" content="Personal portfolio and curriculum vitae of Lukman Ariff Ibrahim — CompTIA A+ Certified Technical Support &amp; IT Operations Specialist based in Kuala Lumpur, Malaysia.">
   <style>
     :root {
-      --bg-color: #f4f6f8;
-      --text-color: #333;
-      --card-bg: #ecf0f1;
+      --brand: #467886;
+      --brand-dark: #2f5560;
+      --brand-light: #e8f1f3;
+      --accent: #b3e5a1;
+      --accent-soft: #eef8ea;
+      --accent-ink: #1e4d18;
+      --bg: #f6f8f9;
+      --surface: #ffffff;
+      --border: #dce4e7;
+      --border-strong: #c5d2d7;
+      --ink: #182328;
+      --ink-secondary: #3e5058;
+      --muted: #5f7179;
+      --radius: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 2px rgba(24, 35, 40, 0.05);
+      --shadow: 0 4px 16px rgba(24, 35, 40, 0.06);
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 20px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-10: 48px;
+      --space-12: 64px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
 
-    body.dark {
-      --bg-color: #1e1e1e;
-      --text-color: #f5f5f5;
-      --card-bg: #2c3e50;
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
     }
 
     body {
-      font-family: 'Segoe UI', sans-serif;
       margin: 0;
-      padding: 0;
-      background-color: var(--bg-color);
-      color: var(--text-color);
-      transition: background-color 0.3s, color 0.3s;
+      font-family: var(--font);
+      color: var(--ink);
+      background-color: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
-    header {
-      background-color: #2c3e50;
-      color: white;
-      padding: 2rem;
-      text-align: center;
-      position: relative;
-    }
-
-    #typewriter {
-      font-weight: bold;
-      font-size: 1.4rem;
-      color: #f1c40f;
-      margin-top: 10px;
-      display: inline-block;
-    }
-
-    .dark-toggle {
-      position: absolute;
-      top: 1rem;
-      right: 1rem;
-      background: white;
-      color: #2c3e50;
-      border: none;
-      padding: 0.4rem 0.8rem;
-      border-radius: 5px;
-      cursor: pointer;
-      font-weight: bold;
-    }
-
-    section {
-      padding: 2rem;
-      max-width: 800px;
-      margin: auto;
-    }
-
-    h2 {
-      border-bottom: 2px solid #ccc;
-      padding-bottom: 0.5rem;
-      margin-bottom: 1rem;
-    }
-
-    .skills ul, .job-categories ul {
-      list-style: none;
-      padding: 0;
-    }
-
-    .skills li, .job-categories li {
-      background-color: var(--card-bg);
-      margin: 0.5rem 0;
-      padding: 0.5rem 1rem;
-      border-radius: 5px;
+    img {
+      max-width: 100%;
+      display: block;
     }
 
     a {
-      color: #2980b9;
+      color: var(--brand-dark);
       text-decoration: none;
     }
 
@@ -88,120 +69,1680 @@
       text-decoration: underline;
     }
 
-    footer {
-      text-align: center;
-      padding: 1rem;
-      background-color: #eee;
-      font-size: 0.9rem;
-      margin-top: 3rem;
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
     }
 
-    footer.dark {
-      background-color: #2c3e50;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
-    <h1>Hello! 👋 I'm a Self-Learner</h1>
-    <div id="typewriter"></div>
-  </header>
-
-  <section>
-    <h2>About Me</h2>
-    <p>
-      I'm currently working full-time in IT support, with hands-on experience in helpdesk operations,
-      user access control, and hospitality technology including PMS, POS, and Booking Engine tools.
-    </p>
-    <p>
-      Outside of work, I'm learning Python from scratch and building better habits to achieve personal and financial stability.
-    </p>
-  </section>
-
-  <section class="skills">
-    <h2>Skills & Interests</h2>
-    <ul>
-      <li>IT Support & Helpdesk Operations</li>
-      <li>Python (Beginner Level)</li>
-      <li>System Admin Basics</li>
-      <li>Time & Habit Management</li>
-      <li>Personal Projects and Growth</li>
-    </ul>
-  </section>
-
-  <!-- Add new section for job categories -->
-  <section class="job-categories">
-    <h2>Job Categories</h2>
-    <ul>
-      <li><strong>Current Jobs:</strong></li>
-      <li>Ezee - Hospitality</li>
-      <li>Sonicboom - Cashless Payment Device</li>
-      <li>Qorva - General IT Service</li>
-      <li><strong>Past Jobs:</strong></li>
-      <!-- Add past job categories here if needed -->
-    </ul>
-  </section>
-
-  <section>
-    <h2>Contact</h2>
-    <p>📧 Email: <em>yourname@example.com</em></p>
-    <p>🌐 GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
-    
-    <!-- Add a button that redirects to another page -->
-    <button onclick="window.location.href='https://www.example.com';">Go to Another Page</button>
-  </section>
-
-  <footer>
-    &copy; 2025 - Made with patience and progress ✨
-  </footer>
-
-  <script>
-    // Dark Mode Toggle
-    function toggleDarkMode() {
-      document.body.classList.toggle('dark');
-      document.querySelector('footer').classList.toggle('dark');
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 var(--space-4);
     }
 
-    // Typing Animation
-    const phrases = [
-      "IT Support Specialist 💻",
-      "Python Learner 🐍",
-      "Habit Builder 📈",
-      "Always Improving 🚀"
-    ];
-
-    let i = 0;
-    let j = 0;
-    let currentPhrase = [];
-    let isDeleting = false;
-    const typeSpeed = 100;
-    const eraseSpeed = 50;
-    const delay = 1000;
-
-    function loop() {
-      document.getElementById('typewriter').innerHTML = currentPhrase.join(" ");
-
-      if (!isDeleting && j <= phrases[i].length) {
-        currentPhrase.push(phrases[i][j]);
-        j++;
-        setTimeout(loop, typeSpeed);
-      } else if (isDeleting && j > 0) {
-        currentPhrase.pop();
-        j--;
-        setTimeout(loop, eraseSpeed);
-      } else if (!isDeleting && j === phrases[i].length) {
-        isDeleting = true;
-        setTimeout(loop, delay);
-      } else if (isDeleting && j === 0) {
-        isDeleting = false;
-        i = (i + 1) % phrases.length;
-        currentPhrase = [];
-        setTimeout(loop, typeSpeed);
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 var(--space-6);
       }
     }
 
-    loop();
+    /* Header / Sticky Nav */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: var(--space-4);
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark:hover {
+      text-decoration: none;
+    }
+
+    .brand-monogram {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--brand);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      flex-shrink: 0;
+    }
+
+    .nav-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .nav-links {
+      display: none;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: var(--space-1);
+    }
+
+    .nav-links.open {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 64px;
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: var(--space-3) var(--space-4);
+      box-shadow: var(--shadow);
+    }
+
+    .nav-links a {
+      display: block;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      color: var(--ink-secondary);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      text-decoration: none;
+    }
+
+    @media (min-width: 768px) {
+      .nav-toggle {
+        display: none;
+      }
+      .nav-links {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        background: transparent;
+        border: 0;
+        padding: 0;
+        box-shadow: none;
+        align-items: center;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      font: inherit;
+      font-size: 0.93rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--brand);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-dark);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--brand-light);
+      border-color: var(--brand);
+      color: var(--brand-dark);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(180deg, #ffffff 0%, #f2f7f8 100%);
+      border-bottom: 1px solid var(--border);
+      padding: var(--space-8) 0 var(--space-10);
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        padding: var(--space-12) 0;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+      align-items: center;
+    }
+
+    @media (min-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1.45fr 0.95fr;
+        gap: var(--space-10);
+      }
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      color: var(--accent-ink);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: var(--space-4);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2f8f26;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      margin: 0 0 var(--space-3);
+      font-size: clamp(2rem, 4.2vw, 2.85rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .hero-subtitle {
+      margin: 0 0 var(--space-4);
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--brand-dark);
+    }
+
+    .hero-lead {
+      margin: 0 0 var(--space-6);
+      font-size: 1rem;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-bottom: var(--space-6);
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-meta-item strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Profile Card in Hero */
+    .profile-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      max-width: 380px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .profile-photo-wrap {
+      background: #eef3f5;
+      padding: var(--space-5) var(--space-5) 0;
+      display: flex;
+      justify-content: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .profile-photo {
+      width: 220px;
+      height: 250px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 10px 10px 0 0;
+      border: 1px solid var(--border);
+      border-bottom: 0;
+      background: #ffffff;
+    }
+
+    .profile-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .stat-cell {
+      padding: var(--space-3) var(--space-2);
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat-cell:last-child {
+      border-right: 0;
+    }
+
+    .stat-value {
+      display: block;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--brand-dark);
+      line-height: 1.25;
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .profile-facts {
+      padding: var(--space-4) var(--space-5);
+      display: grid;
+      gap: var(--space-2);
+      font-size: 0.86rem;
+    }
+
+    .profile-fact-row {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-3);
+      color: var(--muted);
+    }
+
+    .profile-fact-row span:last-child {
+      color: var(--ink);
+      font-weight: 500;
+      text-align: right;
+    }
+
+    /* Sections */
+    .section {
+      padding: var(--space-10) 0;
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      margin-bottom: var(--space-6);
+    }
+
+    @media (min-width: 768px) {
+      .section-header-row {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand);
+      margin: 0 0 var(--space-1);
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .section-desc {
+      margin: var(--space-2) 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 65ch;
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+    }
+
+    .filter-btn {
+      font: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--brand);
+      color: var(--brand-dark);
+    }
+
+    .filter-btn.active {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #ffffff;
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      display: grid;
+      gap: var(--space-5);
+    }
+
+    .role-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .role-card.non-tech {
+      border-left-color: var(--border-strong);
+    }
+
+    .role-top {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      margin-bottom: var(--space-3);
+    }
+
+    @media (min-width: 640px) {
+      .role-top {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+    }
+
+    .role-title {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .role-company {
+      margin: 2px 0 0;
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--brand-dark);
+    }
+
+    .role-period {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      font-size: 0.84rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    @media (min-width: 640px) {
+      .role-period {
+        align-items: flex-end;
+      }
+    }
+
+    .role-duration-badge {
+      display: inline-block;
+      margin-top: 3px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+
+    .role-summary {
+      margin: 0 0 var(--space-4);
+      color: var(--ink-secondary);
+      font-size: 0.94rem;
+    }
+
+    .kpi-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      margin-bottom: var(--space-4);
+    }
+
+    .kpi-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      color: var(--accent-ink);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .stack-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: var(--space-4);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      font-size: 0.79rem;
+      font-weight: 500;
+    }
+
+    .role-details {
+      border-top: 1px solid var(--border);
+      padding-top: var(--space-3);
+    }
+
+    .role-details summary {
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--brand-dark);
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      user-select: none;
+    }
+
+    .role-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .role-details summary::before {
+      content: "+";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .role-details[open] summary::before {
+      content: "−";
+    }
+
+    .detail-body {
+      margin-top: var(--space-4);
+      display: grid;
+      gap: var(--space-4);
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    .detail-group h4 {
+      margin: 0 0 var(--space-2);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .detail-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .milestone-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: var(--space-3);
+    }
+
+    .milestone-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: var(--space-3) var(--space-4);
+    }
+
+    .milestone-date {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--brand);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .milestone-box strong {
+      display: block;
+      margin: 2px 0 6px;
+      color: var(--ink);
+      font-size: 0.9rem;
+    }
+
+    .milestone-box p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: var(--space-5);
+    }
+
+    .skill-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .skill-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-2);
+    }
+
+    .skill-card h3 {
+      margin: 0;
+      font-size: 1.02rem;
+      color: var(--ink);
+    }
+
+    .tier-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .tier-confident {
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      border: 1px solid var(--accent);
+    }
+
+    .tier-moderate {
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      border: 1px solid #c5dce2;
+    }
+
+    .tier-basic {
+      background: #eef1f3;
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-strong);
+    }
+
+    .skill-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+      display: grid;
+      gap: 5px;
+    }
+
+    /* Education & Certs */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: var(--space-5);
+      margin-bottom: var(--space-8);
+    }
+
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-5);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .edu-card.highlight {
+      border-top: 3px solid var(--brand);
+    }
+
+    .edu-type {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--brand);
+    }
+
+    .edu-card h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .edu-org {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .edu-meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .edu-link {
+      margin-top: auto;
+      padding-top: var(--space-2);
+      font-size: 0.86rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Academic Progress Table */
+    .table-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .table-card-head {
+      padding: var(--space-5) var(--space-6);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-3);
+    }
+
+    .table-card-head h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      color: var(--ink);
+    }
+
+    .table-card-head p {
+      margin: 2px 0 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.89rem;
+      min-width: 560px;
+    }
+
+    thead th {
+      text-align: left;
+      padding: 12px 18px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+
+    thead th.num,
+    tbody td.num {
+      text-align: right;
+    }
+
+    tbody td {
+      padding: 13px 18px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--ink-secondary);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    tbody tr:hover {
+      background: #f9fbfc;
+    }
+
+    .sem-label {
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .cgpa-val {
+      font-family: var(--mono);
+      font-weight: 700;
+      color: var(--brand-dark);
+      white-space: nowrap;
+    }
+
+    .course-pill {
+      display: inline-block;
+      margin: 2px 6px 2px 0;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--ink);
+    }
+
+    .course-code {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-left: 4px;
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: var(--space-4);
+    }
+
+    .contact-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .contact-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    .contact-value {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .contact-actions {
+      margin-top: var(--space-2);
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+    }
+
+    .btn-sm {
+      padding: 6px 12px;
+      font-size: 0.82rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--ink);
+      color: #d6e0e4;
+      padding: var(--space-8) 0;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    @media (min-width: 640px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .site-footer a {
+      color: var(--accent);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+<style data-link-removed-style>a[data-link-removed],a[href*="zPythonSafez"]:not([onclick]){pointer-events:none!important;cursor:default!important;opacity:.6}</style></head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-monogram" aria-hidden="true">LA</span>
+        <span>Lukman Ariff Ibrahim</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero / About -->
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            CompTIA A+ Certified &bull; Available 18 January 2027
+          </div>
+          <h1>Lukman Ariff Ibrahim</h1>
+          <p class="hero-subtitle">Technical Support &amp; IT Operations Specialist</p>
+          <p class="hero-lead">
+            IT support professional with 3 years 9 months of dedicated technical experience (8 years 11 months total professional experience) spanning enterprise end-user support for North America (Oil &amp; Gas), SaaS &amp; on-prem hospitality systems, and Tier 1 IT helpdesk operations. CompTIA A+ certified, actively pursuing CompTIA Network+ and a part-time Bachelor of Information Technology at Open University Malaysia.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Get in Touch</a>
+            <a rel="noopener" class="btn btn-secondary" data-link-removed aria-disabled="true" role="link" title="Link removed: its address didn't come from this conversation.">
+              View Credly Badges
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+          <div class="hero-meta-row">
+            <span class="hero-meta-item"><strong>Location:</strong> Wangsa Maju, Kuala Lumpur</span>
+            <span class="hero-meta-item"><strong>Languages:</strong> Bahasa Melayu (Native), English (Conversational)</span>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Profile overview">
+          <div class="profile-photo-wrap">
+            <img src="data:image/jpeg;base64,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" alt="Portrait of Lukman Ariff Ibrahim" class="profile-photo">
+          </div>
+          <div class="profile-stats">
+            <div class="stat-cell">
+              <span class="stat-value">3y 9m</span>
+              <span class="stat-label">IT &amp; Technical</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-value">5y 2m</span>
+              <span class="stat-label">Non-Technical</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-value">8y 11m</span>
+              <span class="stat-label">Total Career</span>
+            </div>
+          </div>
+          <div class="profile-facts">
+            <div class="profile-fact-row">
+              <span>Last Role</span>
+              <span>Associate-Technical Support</span>
+            </div>
+            <div class="profile-fact-row">
+              <span>Company</span>
+              <span>Tech Mahindra ICT Services</span>
+            </div>
+            <div class="profile-fact-row">
+              <span>OUM B.IT CGPA</span>
+              <span>3.80 (Sem 8)</span>
+            </div>
+            <div class="profile-fact-row">
+              <span>Next Target</span>
+              <span>CompTIA Network+ (Jan 2027)</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="section-kicker">Professional Timeline</p>
+            <h2 class="section-title">Work Experience</h2>
+            <p class="section-desc">Complete career history across enterprise IT support, SaaS hospitality helpdesk, call center operations, and customer service.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter work experience">
+            <button type="button" class="filter-btn active" data-exp-filter="all">All Roles</button>
+            <button type="button" class="filter-btn" data-exp-filter="tech">IT &amp; Technical</button>
+            <button type="button" class="filter-btn" data-exp-filter="other">Earlier Experience</button>
+          </div>
+        </div>
+
+        <div class="timeline" id="experienceList">
+          <!-- Tech Mahindra -->
+          <article class="role-card" data-category="tech">
+            <div class="role-top">
+              <div>
+                <h3 class="role-title">Associate – Technical Support</h3>
+                <p class="role-company">Tech Mahindra ICT Services Malaysia Sdn Bhd</p>
+              </div>
+              <div class="role-period">
+                <span>July 2025 – October 2026</span>
+                <span class="role-duration-badge">1 Year 4 Months</span>
+              </div>
+            </div>
+            <p class="role-summary">
+              End-User Support Analyst (Contractor) assigned to <strong>Baker Hughes Company</strong> (Oil &amp; Gas Industry), supporting English-speaking users across North America (USA &amp; Canada) during Malaysia midnight shift for hardware, software, and network incidents.
+            </p>
+            <div class="kpi-strip">
+              <span class="kpi-chip">Daily KPI: 29 ticket interactions/day</span>
+              <span class="kpi-chip">Region: North America (USA &amp; Canada)</span>
+              <span class="kpi-chip">Channels: ServiceNow Chat, Call &amp; Email</span>
+            </div>
+            <div class="stack-tags">
+              <span class="tag">Microsoft 365</span>
+              <span class="tag">Active Directory</span>
+              <span class="tag">Entra ID &amp; Intune</span>
+              <span class="tag">ServiceNow (CMDB / KB)</span>
+              <span class="tag">Citrix</span>
+              <span class="tag">CyberArk</span>
+              <span class="tag">Windows 365 VDI</span>
+              <span class="tag">SAP &amp; Ariba</span>
+              <span class="tag">BitLocker</span>
+              <span class="tag">Palo Alto GlobalProtect VPN</span>
+            </div>
+            <details class="role-details">
+              <summary>View full responsibilities &amp; IT stack</summary>
+              <div class="detail-body">
+                <div class="detail-group">
+                  <h4>Key Responsibilities</h4>
+                  <ul class="detail-list">
+                    <li>Acted as first point of contact for incident tickets received via ServiceNow Chat, Call, and self-service email, maintaining professional communication and SLA compliance.</li>
+                    <li>Diagnosed complex hardware, software, firmware, peripheral, and network issues tailored to Baker Hughes' Oil &amp; Gas operational environment.</li>
+                    <li>Updated ticket documentation and executed structured follow-ups with end-users and internal teams using ServiceNow.</li>
+                    <li>Collaborated closely with L2–L4 support, application support, Directory Services Admin team, team leaders, team captains, mentors, and peers to triage and escalate complex incidents.</li>
+                    <li>Completed regular training and refresher sessions every 2–3 months with the Team Leader and Quality Analyst to sustain support quality.</li>
+                    <li><strong>Contract Note (October 2026):</strong> Concluded renewable 1-year contract 2 months early to focus on professional IT certifications (CompTIA A+ &amp; Network+) and a short career break.</li>
+                  </ul>
+                </div>
+                <div class="detail-group">
+                  <h4>Detailed Technical Stack</h4>
+                  <ul class="detail-list">
+                    <li><strong>Microsoft 365:</strong> SharePoint, OneDrive, Teams, Exchange Online, Outlook, Intune, Entra ID.</li>
+                    <li><strong>Active Directory:</strong> DL/Mailbox configuration, Group Policy &amp; UAC management.</li>
+                    <li><strong>ServiceNow:</strong> CMDB, Knowledge Base (KB) Articles, Incident Management, Change Request, Escalation, SLA Compliance.</li>
+                    <li><strong>Security &amp; Access:</strong> Citrix, CyberArk, Windows 365 VDI, Account Security &amp; MFA user training, SAP &amp; Ariba access provisioning, Smart Card setup, Network Folder, BitLocker, Palo Alto GlobalProtect VPN.</li>
+                    <li><strong>Endpoints:</strong> Network/Local Printer troubleshooting and workstation troubleshooting (software, firmware, network, peripheral).</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- Ezee Technosys -->
+          <article class="role-card" data-category="tech">
+            <div class="role-top">
+              <div>
+                <h3 class="role-title">IT Helpdesk</h3>
+                <p class="role-company">Ezee Technosys (M) Sdn Bhd</p>
+              </div>
+              <div class="role-period">
+                <span>April 2024 – June 2025</span>
+                <span class="role-duration-badge">1 Year 3 Months</span>
+              </div>
+            </div>
+            <p class="role-summary">
+              First-line inbound technical support specialist providing installation, configuration, maintenance, troubleshooting, and client training across SaaS and On-Prem Hospitality software ecosystems and third-party hardware/software integrations.
+            </p>
+            <div class="kpi-strip">
+              <span class="kpi-chip">Volume: ~350 support tickets/month</span>
+              <span class="kpi-chip">PIC: 6-to-1 Account Merge (COBNB)</span>
+              <span class="kpi-chip">Rollout: LHDN E-Invoice Module</span>
+            </div>
+            <div class="stack-tags">
+              <span class="tag">Cloud &amp; On-Prem PMS</span>
+              <span class="tag">POS Systems</span>
+              <span class="tag">Channel Manager (OTAs)</span>
+              <span class="tag">Booking Engine</span>
+              <span class="tag">Doorlock SDK</span>
+              <span class="tag">MyKad Reader</span>
+              <span class="tag">Payment Gateways</span>
+              <span class="tag">Accounting Integrations</span>
+              <span class="tag">XML / API / JSON Logs</span>
+              <span class="tag">LHDN E-Invoicing</span>
+            </div>
+            <details class="role-details">
+              <summary>View key milestones, products &amp; integrations</summary>
+              <div class="detail-body">
+                <div class="detail-group">
+                  <h4>Key Project Milestones</h4>
+                  <div class="milestone-grid">
+                    <div class="milestone-box">
+                      <span class="milestone-date">June 2025</span>
+                      <strong>New eZee E-Invoice Module</strong>
+                      <p>Implemented and supported E-Invoice integration with eZee Absolute (Cloud PMS), working with 3rd-party developers on submission errors, E-Invoice &amp; QR code generation, and answering LHDN E-Invoicing queries.</p>
+                    </div>
+                    <div class="milestone-box">
+                      <span class="milestone-date">January 2025</span>
+                      <strong>System Merging PIC (Client: COBNB)</strong>
+                      <p>Led a 1.5-week merge of 6 accounts into 1, coordinating Stop Sell Operations, Channel Manager–OTA mapping, hotel configuration, stakeholder updates, post-merge fixes, and post-mortem analysis.</p>
+                    </div>
+                    <div class="milestone-box">
+                      <span class="milestone-date">December 2024</span>
+                      <strong>Freshchat AI Chatbot Rollout</strong>
+                      <p>Evaluated early-phase AI Chatbot performance for the eZeeM Technical Support Department, providing feedback and suggestions to improve team efficiency and customer satisfaction.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="detail-group">
+                  <h4>Products &amp; Technical Scope</h4>
+                  <ul class="detail-list">
+                    <li><strong>PMS &amp; POS:</strong> eZee Absolute (Cloud PMS), eZee Frontdesk (On-Prem PMS), eZee Optimus (Cloud POS), eZee Burpp (On-Prem), printer &amp; cashiering machine configuration, backend templates (Reports, Invoices, Receipts, KOT, Vouchers, Follow-Up Emails), hotelier policy settings, and PMS report analysis with HQ.</li>
+                    <li><strong>Doorlock SDK Integration:</strong> Configured and tested PMS integration with Adel, BTLock, Jenberg, Hune, Orbita, and ProUSB.</li>
+                    <li><strong>Accounting Integrations:</strong> Set up and troubleshot posting errors and mapping for Autocount, Emas Accounting, SQL Accounting, and QuickBooks.</li>
+                    <li><strong>MyKad/Passport Reader &amp; LAN Diagnostics:</strong> Installed devices, used CMD scripting to register MyKad reader DLL files, and ran LAN diagnostics with Windows Firewall configuration to resolve server-client issues.</li>
+                    <li><strong>Channel Manager (eZee Centrix):</strong> Mapped OTAs (Airbnb, Booking.com, Agoda, Trip.com, Expedia, Traveloka, Tiket.com, Hotelbeds, MakeMyTrip, Bedsnetwork, STAAH, Exely, Meituan) and analyzed XML/JSON logs for unposted bookings, overbookings, and rate/Stop Sell/inventory discrepancies.</li>
+                    <li><strong>Booking Engine &amp; Web:</strong> Configured eZee Reservation rate plans/packages, payment gateways (eGHL, PayPal, iPay88), Open API, eZee Panorama, eZee Mint, and Exabytes Web Hosting.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- Qorva Technology -->
+          <article class="role-card" data-category="tech">
+            <div class="role-top">
+              <div>
+                <h3 class="role-title">Call Center Agent (Tier 1 Technical Support)</h3>
+                <p class="role-company">Qorva Technology Sdn Bhd</p>
+              </div>
+              <div class="role-period">
+                <span>March 2023 – February 2024</span>
+                <span class="role-duration-badge">1 Year</span>
+              </div>
+            </div>
+            <p class="role-summary">
+              Delivered Tier 1 inbound/outbound support, standby on-site desktop support, and ticketing administration across two enterprise client engagements: <strong>Sun Life Malaysia Berhad</strong> and the <strong>Ministry of Home Affairs (KDN)</strong>.
+            </p>
+            <div class="stack-tags">
+              <span class="tag">Zendesk</span>
+              <span class="tag">Active Directory</span>
+              <span class="tag">AirWatch MDM</span>
+              <span class="tag">Cisco AnyConnect VPN</span>
+              <span class="tag">Windows Server</span>
+              <span class="tag">Microsoft 365</span>
+            </div>
+            <details class="role-details">
+              <summary>View project responsibilities</summary>
+              <div class="detail-body">
+                <div class="detail-group">
+                  <h4>Client Engagements</h4>
+                  <ul class="detail-list">
+                    <li><strong>Sun Life Malaysia Berhad — Tier 1 Support:</strong> Assisted insurance agents with quotation and submission applications, user access enquiries, submission status, AirWatch MDM (account creation, remote app installation, device registration), and escalations to Sun Life's technical team.</li>
+                    <li><strong>Sun Life Malaysia HQ — Standby On-Site Desktop Support:</strong> Visited headquarters weekly for training and acted as standby replacement for resident helpdesk staff — handling Windows Server desktop support, Active Directory (Users &amp; Groups), Cisco AnyConnect VPN, AirWatch MDM device setup, and Microsoft 365 licensing.</li>
+                    <li><strong>Ministry of Home Affairs (Kementerian Dalam Negeri):</strong> Administered the ticketing system to dispatch field engineers to premises and compiled case documentation and records for review meetings.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- P-Hailing -->
+          <article class="role-card non-tech" data-category="other">
+            <div class="role-top">
+              <div>
+                <h3 class="role-title">Full-Time P-Hailing Delivery Rider</h3>
+                <p class="role-company">Self-Employed (GrabFood, Foodpanda &amp; McDonald's Delivery Services)</p>
+              </div>
+              <div class="role-period">
+                <span>October 2020 – February 2023</span>
+                <span class="role-duration-badge">2 Years 5 Months</span>
+              </div>
+            </div>
+            <p class="role-summary">
+              Operated full-time across major Malaysian delivery platforms, managing time-sensitive logistics, route efficiency, and customer service.
+            </p>
+          </article>
+
+          <!-- Syarikat Muda Osman -->
+          <article class="role-card non-tech" data-category="other">
+            <div class="role-top">
+              <div>
+                <h3 class="role-title">Retail / Sales Assistant &amp; Stock Checker</h3>
+                <p class="role-company">Syarikat Muda Osman Sdn Bhd</p>
+              </div>
+              <div class="role-period">
+                <span>January 2018 – September 2020</span>
+                <span class="role-duration-badge">2 Years 9 Months</span>
+              </div>
+            </div>
+            <p class="role-summary">
+              Progressed from a 5-month regional Stock Checker contract to a permanent Sales Assistant role at the Kubang Kerian branch.
+            </p>
+            <details class="role-details">
+              <summary>View role breakdown</summary>
+              <div class="detail-body">
+                <div class="detail-group">
+                  <ul class="detail-list">
+                    <li><strong>Sales Assistant (June 2018 – September 2020, Kubang Kerian):</strong> Assisted customers with enquiries, managed inventory levels, and prepared daily inventory reports analyzing high-selling products to keep the store well-stocked and organized.</li>
+                    <li><strong>Stock Checker (January 2018 – May 2018, 5-month contract):</strong> Travelled across Malaysia's East Coast and Klang Valley to conduct annual stock-check operations.</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="section-kicker">Technical Capabilities</p>
+            <h2 class="section-title">Core Skills &amp; Proficiency</h2>
+            <p class="section-desc">Grouped by real-world practice level from hands-on daily enterprise operations to foundational knowledge.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter skills by proficiency">
+            <button type="button" class="filter-btn active" data-skill-filter="all">All Skills</button>
+            <button type="button" class="filter-btn" data-skill-filter="confident">Confident / Active</button>
+            <button type="button" class="filter-btn" data-skill-filter="moderate">Moderately Practising</button>
+            <button type="button" class="filter-btn" data-skill-filter="basic">Foundational</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill-card" data-tier="confident">
+            <div class="skill-card-head">
+              <h3>ITSM &amp; Enterprise Support</h3>
+              <span class="tier-badge tier-confident">Confident / Active</span>
+            </div>
+            <ul class="skill-list">
+              <li>ServiceNow: CMDB, Knowledge Base (KB) Articles, Incident Management, Change Requests, Escalation &amp; SLA Compliance</li>
+              <li>L1–L2 Technical Support, High-Volume Queue Management &amp; Ticket Triage</li>
+              <li>Root Cause Analysis (RCA), SOP Adherence &amp; Technical Documentation</li>
+              <li>Cross-Regional Remote Desktop Support &amp; Stakeholder Communication</li>
+              <li>AI Effective Prompting &amp; Cross-Team Collaboration</li>
+            </ul>
+          </div>
+
+          <div class="skill-card" data-tier="confident">
+            <div class="skill-card-head">
+              <h3>Identity, M365 &amp; Endpoint Security</h3>
+              <span class="tier-badge tier-confident">Confident / Active</span>
+            </div>
+            <ul class="skill-list">
+              <li>Active Directory: DL/Mailbox Configuration, Group Policy &amp; UAC Management</li>
+              <li>Microsoft 365: SharePoint, OneDrive, Teams, Exchange Online, Outlook, Intune, Entra ID</li>
+              <li>Citrix, CyberArk &amp; Windows 365 VDI</li>
+              <li>Account Security, MFA/SSO User Training, Smart Card Setup, BitLocker &amp; Palo Alto GlobalProtect VPN</li>
+              <li>SAP &amp; Ariba Access Provisioning, Network Folders, Printer &amp; Workstation Troubleshooting (Windows 10/11)</li>
+              <li>Cybersecurity Fundamentals, Safe User Practices &amp; Personal Data Protection (PDP) Compliance</li>
+            </ul>
+          </div>
+
+          <div class="skill-card" data-tier="moderate">
+            <div class="skill-card-head">
+              <h3>SaaS Systems, APIs &amp; Integrations</h3>
+              <span class="tier-badge tier-moderate">Moderately Practising</span>
+            </div>
+            <ul class="skill-list">
+              <li>Hospitality SaaS: PMS, POS, Channel Manager &amp; Booking Engine</li>
+              <li>API Integration Troubleshooting (Endpoints, Requests, XML &amp; JSON Log Analysis)</li>
+              <li>Third-Party System Integration Diagnostics &amp; Door Lock SDK Configuration</li>
+              <li>Malaysia LHDN E-Invoicing Submission Methods &amp; Requirements</li>
+              <li>Business Requirement Studies, UAT, Project Coordination, User Training &amp; Log/Audit Trail Monitoring</li>
+            </ul>
+          </div>
+
+          <div class="skill-card" data-tier="moderate">
+            <div class="skill-card-head">
+              <h3>MDM, Hardware, Databases &amp; Scripting</h3>
+              <span class="tier-badge tier-moderate">Moderately Practising</span>
+            </div>
+            <ul class="skill-list">
+              <li>AirWatch MDM Administration, Zendesk &amp; Cisco AnyConnect</li>
+              <li>Wiring, Cabling, Hardware Device Installation &amp; Maintenance, Router/Hub Configuration, Basic Electrical Engineering</li>
+              <li>Raspberry Pi Configuration &amp; Oracle VM</li>
+              <li>C Programming, VS Code &amp; CMD Scripting</li>
+              <li>Database &amp; SQL: Excel, Microsoft Access, Basic SQL Queries</li>
+              <li>On-Prem &amp; Cloud Software Setup &amp; Troubleshooting</li>
+            </ul>
+          </div>
+
+          <div class="skill-card" data-tier="basic">
+            <div class="skill-card-head">
+              <h3>Networking &amp; Infrastructure Concepts</h3>
+              <span class="tier-badge tier-basic">Foundational</span>
+            </div>
+            <ul class="skill-list">
+              <li>TCP/IP Concepts, LAN/WAN, DNS, DHCP, Ports, Switch &amp; Router Configuration</li>
+              <li>Windows Firewall, VPN, Backup &amp; Recovery</li>
+              <li>Google Cloud Service &amp; Microsoft 365 Admin (Mailbox Setup, Access Rights)</li>
+            </ul>
+          </div>
+
+          <div class="skill-card" data-tier="basic">
+            <div class="skill-card-head">
+              <h3>Programming, CLI &amp; Frameworks</h3>
+              <span class="tier-badge tier-basic">Foundational</span>
+            </div>
+            <ul class="skill-list">
+              <li>Python, PowerShell, HTML &amp; CSS</li>
+              <li>Bash for Linux (File Structure, Terminal Commands)</li>
+              <li>ITIL Framework, GitHub &amp; Agile/Scrum Methodologies</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Credentials &amp; Academics</p>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+          <p class="section-desc">Industry certifications, ongoing IT degree at Open University Malaysia, and academic background.</p>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card highlight">
+            <span class="edu-type">Certification &bull; Active</span>
+            <h3>CompTIA A+</h3>
+            <div class="edu-org">CompTIA</div>
+            <p class="edu-meta">Issued: December 14, 2026 &bull; Expires: December 14, 2029</p>
+            <a rel="noopener" class="edu-link" data-link-removed aria-disabled="true" role="link" title="Link removed: its address didn't come from this conversation.">
+              Verify on Credly &rarr;
+            </a>
+          </article>
+
+          <article class="edu-card highlight">
+            <span class="edu-type">Certification &bull; In Progress</span>
+            <h3>CompTIA Network+</h3>
+            <div class="edu-org">CompTIA</div>
+            <p class="edu-meta">Actively studying — tentative exam date: January 15, 2027</p>
+          </article>
+
+          <article class="edu-card highlight">
+            <span class="edu-type">Ongoing Degree</span>
+            <h3>Bachelor of Information Technology</h3>
+            <div class="edu-org">Open University Malaysia (OUM)</div>
+            <p class="edu-meta">Flexible part-time programme (Enrolled May 2023 &bull; Expected completion: December 2029). Current CGPA: <strong>3.80</strong>.</p>
+          </article>
+
+          <article class="edu-card">
+            <span class="edu-type">Pre-University &amp; Secondary</span>
+            <h3>Foundation in Human Sciences (A-Level)</h3>
+            <div class="edu-org">International Islamic University of Malaysia (IIUM)</div>
+            <p class="edu-meta">Graduated January 2017. Previously completed SPM in 2015.</p>
+          </article>
+        </div>
+
+        <!-- OUM Academic Progress Table -->
+        <div class="table-card">
+          <div class="table-card-head">
+            <div>
+              <h3>Bachelor of Information Technology (OUM) — Semester Progress</h3>
+              <p>Flexible part-time programme &bull; Expected completion: December 2029</p>
+            </div>
+            <span class="kpi-chip">Latest CGPA: 3.80 (8th Semester)</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Intake</th>
+                  <th>Semester</th>
+                  <th class="num">CGPA</th>
+                  <th>Completed Courses</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="sem-label">May 2026</td>
+                  <td>8th Semester</td>
+                  <td class="num cgpa-val">3.80</td>
+                  <td>
+                    <span class="course-pill">Data Structure <span class="course-code">CBDS2103</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="sem-label">January 2026</td>
+                  <td>7th Semester</td>
+                  <td class="num cgpa-val">3.81</td>
+                  <td>
+                    <span class="course-pill">System Analysis and Design <span class="course-code">CBAD2103</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="sem-label">September 2025</td>
+                  <td>6th Semester</td>
+                  <td class="num cgpa-val">3.79</td>
+                  <td>
+                    <span class="course-pill">Object-Oriented Programming <span class="course-code">CBOP3203</span></span>
+                    <span class="course-pill">Web Programming <span class="course-code">CBWP2203</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="sem-label">January 2025</td>
+                  <td>5th Semester</td>
+                  <td class="num cgpa-val">3.82</td>
+                  <td>
+                    <span class="course-pill">Thinking Skills and Problem Solving <span class="course-code">SBFS1103</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="sem-label">May 2024</td>
+                  <td>4th Semester</td>
+                  <td class="num cgpa-val">3.80</td>
+                  <td>
+                    <span class="course-pill">Database <span class="course-code">CBDB3403</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="sem-label">January 2024</td>
+                  <td>3rd Semester</td>
+                  <td class="num cgpa-val">3.87</td>
+                  <td>
+                    <span class="course-pill">Computer Programming 2 <span class="course-code">CBCP2202</span></span>
+                    <span class="course-pill">Falsafah Dan Isu Semasa <span class="course-code">MPU3192</span></span>
+                    <span class="course-pill">English for Written Communication <span class="course-code">OUMH1203</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="sem-label">September 2023</td>
+                  <td>2nd Semester</td>
+                  <td class="num cgpa-val">3.92</td>
+                  <td>
+                    <span class="course-pill">Principle of Management <span class="course-code">BBPP1103</span></span>
+                    <span class="course-pill">Computer Programming 1 <span class="course-code">CBCP2101</span></span>
+                    <span class="course-pill">Tamadun Islam dan Asia <span class="course-code">MPU3323</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="sem-label">May 2023</td>
+                  <td>1st Semester</td>
+                  <td class="num cgpa-val">4.00</td>
+                  <td>
+                    <span class="course-pill">Basic Concept of IT <span class="course-code">CBCT2203</span></span>
+                    <span class="course-pill">Learning Skills for 21st Century <span class="course-code">OUMH1603</span></span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Get in Touch</p>
+          <h2 class="section-title">Contact &amp; Availability</h2>
+          <p class="section-desc">Available to start from <strong>18 January 2027</strong>. Reach out via email or phone for IT support, helpdesk, or operations roles.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-label">Email</span>
+            <a href="mailto:arifflukman49@gmail.com" class="contact-value">arifflukman49@gmail.com</a>
+            <div class="contact-actions">
+              <a href="mailto:arifflukman49@gmail.com" class="btn btn-primary btn-sm">Send Email</a>
+              <button type="button" class="btn btn-secondary btn-sm" id="copyEmailBtn">Copy Email</button>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-label">Phone</span>
+            <a class="contact-value" data-link-removed aria-disabled="true" role="link" title="Link removed: its address didn't come from this conversation.">+60 19-962 2431</a>
+            <div class="contact-actions">
+              <a class="btn btn-secondary btn-sm" data-link-removed aria-disabled="true" role="link" title="Link removed: its address didn't come from this conversation.">Call / Dial</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-label">Location &amp; Languages</span>
+            <span class="contact-value">Wangsa Maju, Kuala Lumpur</span>
+            <span style="font-size: 0.86rem; color: var(--muted);">Bahasa Melayu (Native) &bull; English (Conversational)</span>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-label">Verified Credentials</span>
+            <span class="contact-value">Credly Digital Badges</span>
+            <div class="contact-actions">
+              <a rel="noopener" class="btn btn-secondary btn-sm" data-link-removed aria-disabled="true" role="link" title="Link removed: its address didn't come from this conversation.">Open Credly Profile &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; Lukman Ariff Ibrahim &bull; Technical Support &amp; IT Operations</div>
+      <div><a href="#top">Back to top &uarr;</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Mobile navigation toggle
+      var navToggle = document.getElementById('navToggle');
+      var navLinks = document.getElementById('navLinks');
+      if (navToggle && navLinks) {
+        navToggle.addEventListener('click', function () {
+          var isOpen = navLinks.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+        navLinks.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            navLinks.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Experience filter
+      var expButtons = document.querySelectorAll('[data-exp-filter]');
+      var roleCards = document.querySelectorAll('#experienceList .role-card');
+      expButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-exp-filter');
+          expButtons.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          roleCards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Skills filter
+      var skillButtons = document.querySelectorAll('[data-skill-filter]');
+      var skillCards = document.querySelectorAll('#skillsGrid .skill-card');
+      skillButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-skill-filter');
+          skillButtons.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          skillCards.forEach(function (card) {
+            var tier = card.getAttribute('data-tier');
+            if (filter === 'all' || tier === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Copy email button
+      var copyBtn = document.getElementById('copyEmailBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var email = 'arifflukman49@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(function () {
+              copyBtn.textContent = 'Copied!';
+              setTimeout(function () { copyBtn.textContent = 'Copy Email'; }, 2000);
+            }).catch(function () {
+              copyBtn.textContent = email;
+            });
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = email;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+              document.execCommand('copy');
+              copyBtn.textContent = 'Copied!';
+              setTimeout(function () { copyBtn.textContent = 'Copy Email'; }, 2000);
+            } catch (e) {
+              copyBtn.textContent = email;
+            }
+            document.body.removeChild(ta);
+          }
+        });
+      }
+    })();
   </script>
 </body>
 </html>
